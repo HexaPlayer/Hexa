@@ -28,6 +28,11 @@ and stays out of your way while it does it.
   <tr>
     <td align="center"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain</b> — USB Exclusive</sub></td>
     <td align="center"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain</b> — Direct path</sub></td>
+    <td align="center"><img src="docs/screenshots/output-chain-mmap.png" width="240"><br><sub><b>Output chain</b> — resampled and dithered</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/output-chain-downmix.png" width="240"><br><sub><b>Output chain</b> — 5.1 folded to stereo</sub></td>
+    <td align="center"><img src="docs/screenshots/audio-analysis.png" width="240"><br><sub><b>Audio analysis</b> — DR, LUFS, spectrogram</sub></td>
     <td align="center"><img src="docs/screenshots/playback-output.png" width="240"><br><sub><b>Output mode</b> — five ways out</sub></td>
   </tr>
   <tr>
@@ -36,11 +41,12 @@ and stays out of your way while it does it.
     <td align="center"><img src="docs/screenshots/diagnostics.png" width="240"><br><sub><b>Diagnostics</b> — what the device allows</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/settings.png" width="240"><br><sub><b>Settings</b> — every section in one place</sub></td>
     <td align="center"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b> — 10 to 31 bands</sub></td>
     <td align="center"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Parametric EQ</b> — filters and Q</sub></td>
-    <td align="center"><img src="docs/screenshots/dsp-stereo.png" width="240"><br><sub><b>Stereo</b> — balance, width, space</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/dsp-stereo.png" width="240"><br><sub><b>Stereo</b> — balance, width, space</sub></td>
     <td align="center"><img src="docs/screenshots/dsp-level.png" width="240"><br><sub><b>Level</b> — ReplayGain, speed, reverb</sub></td>
     <td align="center"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp; Customisation</b> — accent, font</sub></td>
   </tr>
