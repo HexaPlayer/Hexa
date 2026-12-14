@@ -1,4 +1,4 @@
-# Hexa 3.1 — Renaissance
+# Hexa 4.0 — Euthymia
 
 A music player for Android that hands your audio to the hardware instead of the mixer,
 and stays out of your way while it does it.
@@ -43,8 +43,8 @@ Hexa takes a different route. On supported devices it plays through a **Direct P
 hardware at its own rate and bit depth. No hidden resampling, no silent conversion to
 whatever the system felt like today.
 
-Plug in a USB DAC and the same untouched stream goes out to it — no mixer, no resampling
-on the way (Requires capable Audio HAL).
+Plug in a USB DAC and **USB Exclusive** takes over: Hexa claims the device, drives it at the
+rate and depth it declares, and controls its own hardware volume. (Requires a capable Audio HAL.)
 
 That is the whole point of the app. Everything else exists so this part can work.
 
@@ -57,19 +57,26 @@ limit rather than guessing at the player's.
 
 The part you never see is the part that has to be right.
 
-- **Four output paths, named for what they are** — DIRECT, MMAP, MIXER and SHARED — with the
-  one in use shown on the player, per track
+- **Five output paths, named for what they are** — DIRECT, MMAP, MIXER, SHARED and USB
+  EXCLUSIVE — with the one in use shown on the player, per track, and coloured so you can
+  read it at a glance
 - **It steps down by itself.** If the chosen path cannot be opened, Hexa falls to the next one
   and updates the setting to match, so the screen never claims something the device refused.
   A choice you made by hand is never overridden — only a failure moves it
-- **Rates the device really has.** The rate list is filtered to what the phone's own output
-  port declares, and bit depth steps from 32-bit to 24 to 16 rather than dropping the format
-  altogether
-- **Match the source, or fix the rate.** Play each file at its own rate — the bit-perfect path
-  — or pin one rate for everything
+- **Rates and depths the device really has.** Both lists are filtered to what the output port
+  declares, and anything the DAC refuses is greyed out before you can pick it
+- **Hardware volume, remembered per DAC.** Where the DAC offers a volume control, Hexa uses it
+  and remembers the level and the mode for that device. A DAC you have not used before starts
+  quietly rather than at full output
+- **DSD, three ways** — native, over DoP, or remastered to PCM, with multichannel folded down
+  properly and the path named on the player
+- **Gapless.** The next track is opened while the current one still plays, so an album runs as
+  an album instead of a queue of gaps
 - **Its own decoder.** FFmpeg is built into the APK, so FLAC, ALAC, APE, WavPack, AIFF, DSD,
   Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips. Android's
   decoder is the fallback, and the player tells you which one is working
+- **Resampling and dithering inside Hexa**, through SoXR, at two quality levels — and nothing
+  is converted when there is nothing to convert
 - **Tags read from the file**, not from a database someone else filled in — so an APE or DSF
   file shows its real title, artist and album
 
@@ -78,22 +85,36 @@ The part you never see is the part that has to be right.
 The interface is built to disappear. No chrome competing with the cover, no settings you have
 to hunt for, nothing moving unless you moved it.
 
-- **The cover, the whole cover.** Artwork is drawn at full size and never cropped, over a
-  blurred wash taken from the artwork itself
-- **Controls that look like controls.** A seek bar you can scrub, transport buttons that stay
-  white, and one accent colour you choose — which can tint the seek bar if you want it to
-- **Home that changes daily.** Daily shuffle, Deep cuts, Rediscover and Your rotation, built
-  once a day, with what you played recently right below
+- **The player, rebuilt.** A backdrop drawn from the cover's own colours, a seek bar that
+  follows your finger, transport that stays out of the way, and an output chain sheet that
+  shows every stage from file to DAC
+- **Lyrics, line by line.** The line being sung stays lit while the rest fade with distance.
+  Karaoke timing where the file carries it, a duet set to its own side, backing vocals on
+  their own line beneath the main one, and a timing offset for files that drift
+- **Home that changes daily.** A greeting, quick picks that fill in as your library is read,
+  daily mixes, an album spotlight, genres as cards and your artists
 - **A library that holds still.** Tracks, albums, artists, folders and playlists, each with
-  its own sorting, a draggable scrollbar, and a search that highlights what matched
+  its own sorting and its own place, a draggable scrollbar, and a search that splits into its
+  own sections
 - **It follows what is playing.** Open the player and the list behind it moves to the track
   that is playing, so closing the player leaves you where you left off. A switch in Library
   settings turns it off
 - **Folders Android ignores.** Point Hexa at a folder and it indexes what the system scanner
   skipped; hide a folder without forgetting it
+- **Velvet Blur**, a soft grained glass behind the dock and the mini player — off by default,
+  because it costs performance
 - **Light and dark**, both designed rather than inverted
 - **No account, no tracking, no internet.** The app does not request internet permission at
   all — it cannot send anything anywhere
+
+## Equaliser and DSP
+
+- **Graphic and parametric equalisers**, 10 to 31 bands, with AutoEq import and a searchable
+  library of targets
+- **A convolution reverb**, with the impulse loaded and swapped on its own thread
+- **Balance, virtualizer, headroom gain and tempo**, applied before the stream leaves the app
+- **ReplayGain** read from tags — track or album — with per-track analysis for files that carry
+  none, and it still applies on Dolby tracks so their loudness stays level with everything else
 
 ## Install
 
@@ -115,6 +136,10 @@ Exclusive output at high sample rates and bit depths; others cap it at 48 kHz, a
 expose a path the system mixer resamples anyway. Hexa does not hide that — the player shows
 exactly what happened for the track you are playing, and Diagnostics lists what the phone's
 audio policy declares for each path.
+
+## What changed in 4.0
+
+See [the changelog](docs/CHANGELOG-4.0.md) for everything this release rebuilt.
 
 ## Feedback
 
