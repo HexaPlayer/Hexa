@@ -11,14 +11,29 @@ and stays out of your way while it does it.
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b> — greeting, quick picks, mixes</sub></td>
-    <td align="center"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b> — albums, by release</sub></td>
-    <td align="center"><img src="docs/screenshots/now-playing-direct.png" width="240"><br><sub><b>Now Playing</b> — Direct, 44.1 kHz ALAC</sub></td>
+    <td align="center"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b> — made for you, daily</sub></td>
+    <td align="center"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home, dark</b> — the same, after dark</sub></td>
+    <td align="center"><img src="docs/screenshots/home-sections.png" width="240"><br><sub><b>Home</b> — most played, genres</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain</b> — every stage, named</sub></td>
+    <td align="center"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b> — albums, by release</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="240"><br><sub><b>Search</b> — matches highlighted</sub></td>
+    <td align="center"><img src="docs/screenshots/library-settings.png" width="240"><br><sub><b>Library</b> — folders and index</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/now-playing.png" width="240"><br><sub><b>Now Playing</b> — Direct, 44.1 kHz</sub></td>
+    <td align="center"><img src="docs/screenshots/now-playing-life.png" width="240"><br><sub><b>Now Playing</b> — the cover, whole</sub></td>
     <td align="center"><img src="docs/screenshots/lyrics.png" width="240"><br><sub><b>Lyrics</b> — the sung line, lit</sub></td>
-    <td align="center"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp; Customisation</b> — accent, blur, font</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain</b> — USB Exclusive</sub></td>
+    <td align="center"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain</b> — Direct path</sub></td>
+    <td align="center"><img src="docs/screenshots/playback-output.png" width="240"><br><sub><b>Output mode</b> — five ways out</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b> — DSD, volume, decoders</sub></td>
+    <td align="center"><img src="docs/screenshots/playback-output-quality.png" width="240"><br><sub><b>Quality</b> — resampling and dither</sub></td>
+    <td align="center"><img src="docs/screenshots/diagnostics.png" width="240"><br><sub><b>Diagnostics</b> — what the device allows</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b> — 10 to 31 bands</sub></td>
@@ -27,6 +42,7 @@ and stays out of your way while it does it.
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/dsp-level.png" width="240"><br><sub><b>Level</b> — ReplayGain, speed, reverb</sub></td>
+    <td align="center"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp; Customisation</b> — accent, font</sub></td>
   </tr>
 </table>
 
