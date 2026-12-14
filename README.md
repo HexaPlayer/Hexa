@@ -13,7 +13,6 @@ and stays out of your way while it does it.
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b> — made for you, daily</sub></td>
     <td align="center"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home, dark</b> — the same, after dark</sub></td>
-    <td align="center"><img src="docs/screenshots/home-sections.png" width="240"><br><sub><b>Home</b> — most played, genres</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b> — albums, by release</sub></td>
