@@ -151,14 +151,16 @@ to hunt for, nothing moving unless you moved it.
 
 ### ReplayGain
 
-- **Read from the file's own tags** — album gain when you are listening to an album, track gain
-  when you are not
+- **Two modes, chosen on the card.** Standard applies the tags as written — no tag, no gain
+- **Advanced (slower)** measures the file when it carries no tag, and caches the result, so a
+  library of untagged files levels out too
+- **Track or album gain.** Album gain keeps an album's relative levels intact, falling back to
+  the track tag when that is all the file has
 - **R128 tags honoured**, converted from their -23 LUFS reference rather than treated as
   ReplayGain numbers
-- **No tags, no gain.** Hexa does not invent a level for a file that never declared one
-- **Per-track analysis** for files that carry nothing: dynamic range, LUFS, a spectrogram and
-  the level in each band
-- **Clamped to a sane window**, so one badly tagged file cannot blow the level out
+- **Capped so the equaliser cannot clip it**, whatever the tag or the measurement says
+- **Per-track analysis** to see what a file actually holds: dynamic range, LUFS, a spectrogram
+  and the level in each band
 - **Still applied on Dolby tracks**, so their loudness stays level with everything else even
   when the effects are skipped
 
