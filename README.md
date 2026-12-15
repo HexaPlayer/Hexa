@@ -97,9 +97,7 @@ The part you never see is the part that has to be right.
   decoder is the fallback, and the player tells you which one is working
 - **Resampling and dithering inside Hexa**, through SoXR, at two quality levels — and nothing
   is converted when there is nothing to convert
-- **Tags read from the file**, not from a database someone else filled in — so an APE or DSF
-  file shows its real title, artist and album
-
+  
 ## A sleek, minimal interface
 
 The interface is built to disappear. No chrome competing with the cover, no settings you have
