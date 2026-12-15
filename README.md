@@ -106,8 +106,16 @@ The part you never see is the part that has to be right.
   separate Preferred Dolby decoder, where the device's decoder keeps the Atmos object layer
   while FFmpeg decodes the channels but drops the objects. Changing either reopens the output
   at once, and the player tells you which one is working
-- **Resampling and dithering inside Hexa**, through SoXR, at two quality levels — and nothing
-  is converted when there is nothing to convert
+- **Resampling and dithering inside Hexa**, through SoXR, so the conversion happens in the app
+  rather than in the system mixer
+- **Resampling quality — High or Very High.** High is SoX's high-quality recipe; Very High is its
+  very-high one, which costs more and converts cleaner. Used only when the output rate differs
+  from the file's
+- **Dithering quality — High or Very High.** High is flat triangular dither; Very High moves that
+  noise out of the midrange, where it is easiest to hear. Used only when the output is narrower
+  than the file
+- **Nothing is converted when there is nothing to convert**, and dither follows the depth the DAC
+  actually opened at
   
 ## A sleek, minimal interface
 
