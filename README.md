@@ -85,16 +85,27 @@ The part you never see is the part that has to be right.
   A choice you made by hand is never overridden — only a failure moves it
 - **Rates and depths the device really has.** Both lists are filtered to what the output port
   declares, and anything the DAC refuses is greyed out before you can pick it
-- **Hardware volume, remembered per DAC.** Where the DAC offers a volume control, Hexa uses it
-  and remembers the level and the mode for that device. A DAC you have not used before starts
-  quietly rather than at full output
-- **DSD, three ways** — native, over DoP, or remastered to PCM, with multichannel folded down
-  properly and the path named on the player
+- **Two kinds of volume, on the card.** Software scales the signal before it reaches the DAC;
+  Hardware uses the DAC's own control, which needs USB Exclusive and a DAC that reports one —
+  where it does not, Hexa stays on Software rather than pretending
+- **Remembered per DAC**, level and type together, so each device comes back as you left it; one
+  you have never used starts at 30 %. DSD always uses the DAC's volume, since a DSD stream is
+  never scaled, and USB Exclusive has a volume bar of its own because Android's cannot reach it
+- **DSD, three ways.** Remaster decodes to PCM and takes it to the highest 44.1 family rate the
+  output accepts; DoP packs the bits into PCM frames the DAC will take, only for an alternate
+  that justifies it; Native sends raw DSD on its own alternate, never a PCM one. A DAC that
+  declares DSD becomes the default, with a force switch for hardware that plays it without
+  saying so. Multichannel folds through the same stage that folds PCM, the path is named on the
+  player, and DSD is never scaled
 - **Gapless.** The next track is opened while the current one still plays, so an album runs as
   an album instead of a queue of gaps
 - **Its own decoder.** FFmpeg is built into the APK, so FLAC, ALAC, APE, WavPack, AIFF, DSD,
-  Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips. Android's
-  decoder is the fallback, and the player tells you which one is working
+  Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips
+- **Two decoder preferences, chosen separately.** Preferred decoder for everything that is not
+  Dolby — FFmpeg reads more formats, MediaCodec uses the device's own hardware decoder — and a
+  separate Preferred Dolby decoder, where the device's decoder keeps the Atmos object layer
+  while FFmpeg decodes the channels but drops the objects. Changing either reopens the output
+  at once, and the player tells you which one is working
 - **Resampling and dithering inside Hexa**, through SoXR, at two quality levels — and nothing
   is converted when there is nothing to convert
   
