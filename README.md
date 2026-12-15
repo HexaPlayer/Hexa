@@ -106,11 +106,20 @@ to hunt for, nothing moving unless you moved it.
 - **The player, rebuilt.** A backdrop drawn from the cover's own colours, a seek bar that
   follows your finger, transport that stays out of the way, and an output chain sheet that
   shows every stage from file to DAC
-- **Lyrics, line by line.** The line being sung stays lit while the rest fade with distance.
-  Karaoke timing where the file carries it, a duet set to its own side, backing vocals on
-  their own line beneath the main one, and a timing offset for files that drift
-- **Home that changes daily.** A greeting, quick picks that fill in as your library is read,
-  daily mixes, an album spotlight, genres as cards and your artists
+- **Lyrics, line by line.** Word-synced timing where the file carries it, line-synced where it
+  does not, and a plain list when there is none. The line being sung stays lit while the rest
+  fade with distance, and a word-timed line lights as it is sung rather than all at once;
+  overlapping lines both stay lit, so one that begins before the last ends never cuts it short.
+  A duet is read from the speaker tags and set to its own side, backing vocals sit on their own
+  line beneath the main one and stay dim until they are sung, and a timing offset handles files
+  that drift — adjustable while the track plays
+- **Home that changes daily.** A greeting that knows the time of day, over a backdrop taken
+  from your own artwork. Quick picks draw fifteen tracks with artist and album variety, filling
+  in as the library is scanned and then holding still, so the row never shuffles under your
+  thumb. Made for you rebuilds its mixes each day — daily shuffle, deep cuts, rediscovery, a
+  rotation of what you play — beside an album spotlight that never repeats until it has shown
+  them all and can be spun by hand, genre cards, your artists, most played, and what has just
+  arrived. Any card plays from its play icon, and opens as a playlist from anywhere else
 - **A library that holds still.** Tracks, albums, artists, folders and playlists, each with
   its own sorting and its own place, a draggable scrollbar, and a search that splits into its
   own sections
@@ -127,12 +136,31 @@ to hunt for, nothing moving unless you moved it.
 
 ## Equaliser and DSP
 
-- **Graphic and parametric equalisers**, 10 to 31 bands, with AutoEq import and a searchable
-  library of targets
-- **A convolution reverb**, with the impulse loaded and swapped on its own thread
-- **Balance, virtualizer, headroom gain and tempo**, applied before the stream leaves the app
-- **ReplayGain** read from tags — track or album — with per-track analysis for files that carry
-  none, and it still applies on Dolby tracks so their loudness stays level with everything else
+- **Graphic and parametric equalisers**, side by side, each on its own card
+- **10, 15, 20, 25 or 31 bands**, each with its own frequency set, down to 20 Hz and up to
+  20 kHz on the dense ones
+- **Parametric bands** with their own frequency, gain and Q, so a cut can be as narrow or as
+  broad as the room needs
+- **AutoEq import**, with a searchable library of published targets applied in one tap
+- **A convolution reverb**, its impulse loaded and swapped on its own thread so the player
+  never stutters
+- **Balance, stereo width, virtualizer, mono, pre-amp and headroom gain**, so a boosted curve
+  does not clip, and **tempo** with pitch preserved
+- **Every control on its own card**, with changes landing as you make them, and Dolby tracks
+  able to skip the effects entirely
+
+### ReplayGain
+
+- **Read from the file's own tags** — album gain when you are listening to an album, track gain
+  when you are not
+- **R128 tags honoured**, converted from their -23 LUFS reference rather than treated as
+  ReplayGain numbers
+- **No tags, no gain.** Hexa does not invent a level for a file that never declared one
+- **Per-track analysis** for files that carry nothing: dynamic range, LUFS, a spectrogram and
+  the level in each band
+- **Clamped to a sane window**, so one badly tagged file cannot blow the level out
+- **Still applied on Dolby tracks**, so their loudness stays level with everything else even
+  when the effects are skipped
 
 ## Install
 
