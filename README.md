@@ -58,24 +58,25 @@
   </tr>
 </table>
 
-## 🎧 The file reaches the DAC as it was written
+## 🎧 High-resolution output, honestly
 
-A 24-bit / 96 kHz master is 24-bit / 96 kHz on disk. Getting it to a DAC in that state means
-nothing in between may touch it — not the system mixer, not a resampler nobody asked for, not
-a volume stage that quietly folds it to 16-bit on the way out.
+Most Android players hand your music to the system mixer, and the mixer resamples it to
+whatever the phone happens to be doing at that moment. A 24-bit / 96 kHz file comes out at
+48 kHz, and nothing on screen tells you it happened.
 
-Hexa opens the output itself. Where a device allows it, a **Direct Path** or **MMAP Exclusive**
-stream goes straight to the hardware at the file's own rate and depth, and the mixer never
-sees the samples. Plug in a USB DAC and **USB Exclusive** claims the device outright: the rate
-and depth come from what the DAC declares, and the volume comes from the DAC's own control, so
-the stream is never scaled on its way out.
+Hexa goes another way. On supported devices it plays through a **Direct Path** or **MMAP
+Exclusive** output that steps around the mixer entirely, so the file reaches the hardware at
+its own rate and bit depth. No hidden resampling, no silent conversion.
+
+Plug in a USB DAC and **USB Exclusive** takes over: Hexa claims the device, drives it at the
+rate and depth it declares, and controls its own hardware volume. (Requires a capable Audio HAL.)
 
 That is the whole point of the app. Everything else exists so this part can work.
 
-And when a device will not allow it, Hexa says so rather than dressing it up. The player
-reports the path, rate and depth **actually used** for the track playing — not the ones that
-were requested. If your phone caps Direct at 48 kHz, you see 48 kHz, and you know it is the
-phone's limit rather than a guess at the player's.
+And when a phone doesn't allow it, Hexa says so. The player reports the path, rate and depth
+that were **actually used** for the track playing — not the ones that were requested. If your
+phone caps direct output at 48 kHz, you will see 48 kHz and know it is the phone's limit, not
+a guess at the player's.
 
 ## ⚙️ A robust audio engine
 
