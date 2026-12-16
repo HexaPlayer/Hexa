@@ -1,9 +1,20 @@
-# Hexa 4.0 — Euthymia
+<p align="center">
+  <img src="docs/icon.png" width="140" alt="Hexa">
+</p>
 
-A music player for Android that hands your audio to the hardware instead of the mixer,
-and stays out of your way while it does it.
+<h1 align="center">Hexa</h1>
 
-**[Support, feedback and bug reports → Telegram](https://t.me/HexaPlayerSupport)**
+<p align="center">
+  <b>A bit-perfect music player for Android</b><br>
+  It hands your audio to the hardware instead of the mixer, and stays out of your way while it does it.
+</p>
+
+<p align="center">
+  <a href="https://github.com/HexaPlayer/Hexa/releases/latest"><img src="https://img.shields.io/github/v/release/HexaPlayer/Hexa?style=flat-square&label=RELEASE&color=blue" alt="Release"></a>
+  <img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=flat-square&label=DOWNLOADS&color=green" alt="Downloads">
+  <img src="https://img.shields.io/badge/ANDROID-8.0%2B-orange?style=flat-square" alt="Android 8.0+">
+  <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/SUPPORT-TELEGRAM-blue?style=flat-square" alt="Telegram support"></a>
+</p>
 
 ---
 
