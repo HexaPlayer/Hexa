@@ -69,12 +69,19 @@ hardware access. Hexa gives you a choice over all that.
 Five output routes, each approaching audio playback differently:
 
 - **Direct** — Hexa opens the device's direct output port itself, so the stream reaches the
-  hardware without passing through the mixer. Where a phone exposes one, the file keeps its own
-  rate and depth.
-- **MMAP Exclusive** — the same idea through the low-latency MMAP path: Hexa holds the output
-  exclusively, and if the stream stalls it steps down to Direct before it ever reaches the mixer.
-- **USB Exclusive** — Hexa claims the USB DAC itself, asks what it accepts, and drives it at
-  that rate and depth, with the DAC's own volume control and native DSD.
+  hardware without passing through the mixer. The port is asked what rates and depths it
+  accepts, and the file is matched to that list rather than to the system's. When a file cannot
+  be met exactly, the rate is chosen first and the depth second, and the player reports what was
+  used, not what was asked for.
+- **MMAP Exclusive** — the same idea on the low-latency path. Hexa holds the output
+  exclusively, which is what lets it keep a short buffer without the mixer interleaving its own
+  clock. If the stream stalls, it steps down to Direct before it ever falls to the mixer, and
+  the depth it stalled at is remembered so the next track does not repeat the failure.
+- **USB Exclusive** — Hexa claims the USB DAC itself: it reads what the device declares, asks
+  the clock which rates it accepts, and opens the alternate that matches. Rate and depth come
+  from the DAC rather than from Android, volume comes from the DAC's own control, and DSD goes
+  out on its own alternate instead of being packed into PCM. The grant survives a cold start,
+  and each DAC remembers its own level and volume mode.
 - **AAudio Shared** — the modern low-latency API, sharing the output with the system. It still
   passes through the mixer, but with less latency than the standard path.
 - **AudioTrack** — the standard Android output, shared and mixed. The one every device has, and
@@ -93,9 +100,8 @@ or conversion becomes necessary, you aren't left guessing.
 
 The part you never see is the part that has to be right.
 
-- **Five output paths, named for what they are** — DIRECT, MMAP, MIXER, SHARED and USB
-  EXCLUSIVE — with the one in use shown on the player, per track, and coloured so you can
-  read it at a glance
+- **The path in use is always on screen**, per track, and coloured so you can read it at a
+  glance
 - **It steps down by itself.** If the chosen path cannot be opened, Hexa falls to the next one
   and updates the setting to match, so the screen never claims something the device refused.
   A choice you made by hand is never overridden — only a failure moves it
