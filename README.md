@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="docs/icon.png" width="140" alt="Hexa">
+  <img src="docs/banner.png" width="100%" alt="Hexa">
 </p>
-
-<h1 align="center">Hexa</h1>
 
 <p align="center">
   <b>A bit-perfect music player for Android</b><br>
@@ -14,12 +12,12 @@
   <a href="https://github.com/HexaPlayer/Hexa/releases"><img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0B0B0F?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer">
   <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/TELEGRAM-0B0B0F?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
-  <a href="https://www.reddit.com/r/HexaCommunity"><img src="https://img.shields.io/badge/REDDIT-r%2FHexaCommunity-0B0B0F?style=for-the-badge&labelColor=0B0B0F&logo=reddit&logoColor=FF4500" alt="r/HexaCommunity"></a>
+  <a href="https://www.reddit.com/r/HexaCommunity"><img src="https://img.shields.io/badge/REDDIT-0B0B0F?style=for-the-badge&logo=reddit&logoColor=FF4500" alt="r/HexaCommunity"></a>
 </p>
 
 ---
 
-## Screenshots
+## 📸 Screenshots
 
 <table>
   <tr>
@@ -64,7 +62,7 @@
   </tr>
 </table>
 
-## High-resolution output, not high-resolution marketing
+## 🎧 High-resolution output, not high-resolution marketing
 
 Most Android players hand your music to the system mixer, and the mixer resamples it to
 whatever the phone happens to be doing at that moment. A 24-bit / 96 kHz file quietly comes
@@ -85,11 +83,11 @@ depth that were **actually used** for the track playing — not the ones that we
 If your phone caps direct output at 48 kHz, you will see 48 kHz and know it is the phone's
 limit rather than guessing at the player's.
 
-## A robust audio engine
+## ⚙️ A robust audio engine
 
 The part you never see is the part that has to be right.
 
-- **Five output paths, named for what they are** — DIRECT, MMAP, MIXER, SHARED and USB
+- **🎛️ Five output paths, named for what they are** — DIRECT, MMAP, MIXER, SHARED and USB
   EXCLUSIVE — with the one in use shown on the player, per track, and coloured so you can
   read it at a glance
 - **It steps down by itself.** If the chosen path cannot be opened, Hexa falls to the next one
@@ -97,23 +95,23 @@ The part you never see is the part that has to be right.
   A choice you made by hand is never overridden — only a failure moves it
 - **Rates and depths the device really has.** Both lists are filtered to what the output port
   declares, and anything the DAC refuses is greyed out before you can pick it
-- **Two kinds of volume, on the card.** Software scales the signal before it reaches the DAC;
+- **🔊 Two kinds of volume, on the card.** Software scales the signal before it reaches the DAC;
   Hardware uses the DAC's own control, which needs USB Exclusive and a DAC that reports one —
   where it does not, Hexa stays on Software rather than pretending
 - **Remembered per DAC**, level and type together, so each device comes back as you left it; one
   you have never used starts at 30 %. DSD always uses the DAC's volume, since a DSD stream is
   never scaled, and USB Exclusive has a volume bar of its own because Android's cannot reach it
-- **DSD, three ways.** Remaster decodes to PCM and takes it to the highest 44.1 family rate the
+- **💿 DSD, three ways.** Remaster decodes to PCM and takes it to the highest 44.1 family rate the
   output accepts; DoP packs the bits into PCM frames the DAC will take, only for an alternate
   that justifies it; Native sends raw DSD on its own alternate, never a PCM one. A DAC that
   declares DSD becomes the default, with a force switch for hardware that plays it without
   saying so. Multichannel folds through the same stage that folds PCM, the path is named on the
   player, and DSD is never scaled
-- **Gapless.** The next track is opened while the current one still plays, so an album runs as
+- **🔗 Gapless.** The next track is opened while the current one still plays, so an album runs as
   an album instead of a queue of gaps
-- **Its own decoder.** FFmpeg is built into the APK, so FLAC, ALAC, APE, WavPack, AIFF, DSD,
+- **🧩 Its own decoder.** FFmpeg is built into the APK, so FLAC, ALAC, APE, WavPack, AIFF, DSD,
   Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips
-- **Two decoder preferences, chosen separately.** Preferred decoder for everything that is not
+- **🧩 Two decoder preferences, chosen separately.** Preferred decoder for everything that is not
   Dolby — FFmpeg reads more formats, MediaCodec uses the device's own hardware decoder — and a
   separate Preferred Dolby decoder, where the device's decoder keeps the Atmos object layer
   while FFmpeg decodes the channels but drops the objects. Changing either reopens the output
@@ -126,10 +124,10 @@ The part you never see is the part that has to be right.
 - **Dithering quality — High or Very High.** High is flat triangular dither; Very High moves that
   noise out of the midrange, where it is easiest to hear. Used only when the output is narrower
   than the file
-- **Nothing is converted when there is nothing to convert**, and dither follows the depth the DAC
+- **♻️ Nothing is converted when there is nothing to convert**, and dither follows the depth the DAC
   actually opened at
   
-## A sleek, minimal interface
+## ✨ A sleek, minimal interface
 
 The interface is built to disappear. No chrome competing with the cover, no settings you have
 to hunt for, nothing moving unless you moved it.
@@ -137,21 +135,21 @@ to hunt for, nothing moving unless you moved it.
 - **The player, rebuilt.** A backdrop drawn from the cover's own colours, a seek bar that
   follows your finger, transport that stays out of the way, and an output chain sheet that
   shows every stage from file to DAC
-- **Lyrics, line by line.** Word-synced timing where the file carries it, line-synced where it
+- **📝 Lyrics, line by line.** Word-synced timing where the file carries it, line-synced where it
   does not, and a plain list when there is none. The line being sung stays lit while the rest
   fade with distance, and a word-timed line lights as it is sung rather than all at once;
   overlapping lines both stay lit, so one that begins before the last ends never cuts it short.
   A duet is read from the speaker tags and set to its own side, backing vocals sit on their own
   line beneath the main one and stay dim until they are sung, and a timing offset handles files
   that drift — adjustable while the track plays
-- **Home that changes daily.** A greeting that knows the time of day, over a backdrop taken
+- **🏠 Home that changes daily.** A greeting that knows the time of day, over a backdrop taken
   from your own artwork. Quick picks draw fifteen tracks with artist and album variety, filling
   in as the library is scanned and then holding still, so the row never shuffles under your
   thumb. Made for you rebuilds its mixes each day — daily shuffle, deep cuts, rediscovery, a
   rotation of what you play — beside an album spotlight that never repeats until it has shown
   them all and can be spun by hand, genre cards, your artists, most played, and what has just
   arrived. Any card plays from its play icon, and opens as a playlist from anywhere else
-- **A library that holds still.** Tracks, albums, artists, folders and playlists, each with
+- **📚 A library that holds still.** Tracks, albums, artists, folders and playlists, each with
   its own sorting and its own place, a draggable scrollbar, and a search that splits into its
   own sections
 - **It follows what is playing.** Open the player and the list behind it moves to the track
@@ -159,13 +157,13 @@ to hunt for, nothing moving unless you moved it.
   settings turns it off
 - **Folders Android ignores.** Point Hexa at a folder and it indexes what the system scanner
   skipped; hide a folder without forgetting it
-- **Velvet Blur**, a soft grained glass behind the dock and the mini player — off by default,
+- **🫧 Velvet Blur**, a soft grained glass behind the dock and the mini player — off by default,
   because it costs performance
-- **Light and dark**, both designed rather than inverted
-- **No account, no tracking, no internet.** The app does not request internet permission at
+- **🌗 Light and dark**, both designed rather than inverted
+- **🔒 No account, no tracking, no internet.** The app does not request internet permission at
   all — it cannot send anything anywhere
 
-## Equaliser and DSP
+## 🎚️ Equaliser and DSP
 
 - **Graphic and parametric equalisers**, side by side, each on its own card
 - **10, 15, 20, 25 or 31 bands**, each with its own frequency set, down to 20 Hz and up to
@@ -180,9 +178,9 @@ to hunt for, nothing moving unless you moved it.
 - **Every control on its own card**, with changes landing as you make them, and Dolby tracks
   able to skip the effects entirely
 
-### ReplayGain
+### 🔊 ReplayGain
 
-- **Two modes, chosen on the card.** Standard applies the tags as written — no tag, no gain
+- **🔊 Two modes, chosen on the card.** Standard applies the tags as written — no tag, no gain
 - **Advanced (slower)** measures the file when it carries no tag, and caches the result, so a
   library of untagged files levels out too
 - **Track or album gain.** Album gain keeps an album's relative levels intact, falling back to
@@ -195,11 +193,11 @@ to hunt for, nothing moving unless you moved it.
 - **Still applied on Dolby tracks**, so their loudness stays level with everything else even
   when the effects are skipped
 
-## Install
+## 📦 Install
 
-1. Download the latest APK from [Releases](../../releases).
-2. Open it. Android will ask permission to install from this source; allow it.
-3. Play Protect may offer to scan the app, because it has not seen this one before.
+1. ⬇️ Download the latest APK from [Releases](../../releases).
+2. 📲 Open it. Android will ask permission to install from this source; allow it.
+3. 🛡️ Play Protect may offer to scan the app, because it has not seen this one before.
    "Install without scanning" is fine.
 
 Requires Android 8.0 or newer on a 64-bit device.
@@ -208,7 +206,7 @@ Requires Android 8.0 or newer on a 64-bit device.
 signed with a different key cannot be installed over it. If Android refuses the update,
 uninstall the old app first. That is a one-time step.
 
-## A note on what your phone allows
+## 📱 A note on what your phone allows
 
 What Hexa can do depends on the phone, not on the app. Some devices allow Direct Path or MMAP
 Exclusive output at high sample rates and bit depths; others cap it at 48 kHz, and some only
@@ -216,13 +214,15 @@ expose a path the system mixer resamples anyway. Hexa does not hide that — the
 exactly what happened for the track you are playing, and Diagnostics lists what the phone's
 audio policy declares for each path.
 
-## What changed in 4.0
+## 🆕 What changed in 4.0
 
 See [the changelog](docs/CHANGELOG-4.0.md) for everything this release rebuilt.
 
-## Feedback
+## 💬 Feedback
 
-Bugs, requests and "this sounds wrong on my phone" all belong in the
-[Telegram group](https://t.me/HexaPlayerSupport). When reporting a playback problem, the
-Diagnostics page is the most useful thing to include — it says which path was used and at
-what rate.
+Bugs, requests and "this sounds wrong on my phone" are all welcome — quick questions in the
+[Telegram group](https://t.me/HexaPlayerSupport), longer ones on
+[r/HexaCommunity](https://www.reddit.com/r/HexaCommunity). 🐛
+
+When reporting a playback problem, the Diagnostics page is the most useful thing to include —
+it says which path was used and at what rate.
