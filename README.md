@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HexaPlayer/Hexa/releases/latest"><img src="https://img.shields.io/github/v/release/HexaPlayer/Hexa?style=flat-square&label=RELEASE&color=blue" alt="Release"></a>
-  <img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=flat-square&label=DOWNLOADS&color=green" alt="Downloads">
-  <img src="https://img.shields.io/badge/ANDROID-8.0%2B-orange?style=flat-square" alt="Android 8.0+">
-  <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/SUPPORT-TELEGRAM-blue?style=flat-square" alt="Telegram support"></a>
+  <a href="https://github.com/HexaPlayer/Hexa/releases/latest"><img src="https://img.shields.io/github/v/release/HexaPlayer/Hexa?style=for-the-badge&label=RELEASE&labelColor=0B0B0F&color=0091FF&logo=github&logoColor=0091FF" alt="Latest release"></a>
+  <img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads">
+  <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0B0B0F?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer">
+  <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/TELEGRAM-SUPPORT-0B0B0F?style=for-the-badge&labelColor=0B0B0F&logo=telegram&logoColor=26A5E4" alt="Telegram support"></a>
 </p>
 
 ---
