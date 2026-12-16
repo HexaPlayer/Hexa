@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>A bit-perfect music player for Android</b><br>
-  More than a music player. A carefully engineered Android audio experience, combining high-fidelity playback, extensive DSP, and a refined interface.
+  More than a music player. A carefully engineered Android audio experience, combining high-fidelity playback, extensive DSP, and a refined interface.<br>
+  Built with passion. Driven by audio.
 </p>
 
 <p align="center">
