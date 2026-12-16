@@ -69,16 +69,16 @@ hardware access. Hexa gives you a choice over all that.
 Five output routes, each approaching audio playback differently:
 
 - **Direct** — the bit-perfect route into a port on the device itself. It steps around the
-  mixer completely. Where an OEM exposes one it may be the headphone jack, the internal DAC,
-  HDMI, or the speakers — but most phones expose none, so it is not widely available.
+  mixer completely. Where an OEM exposes one, it may be internal DAC, USB Audio, HDMI or the
+  speaker — but most phones expose none, so it is not widely available.
 - **MMAP Exclusive** — the practical way around the Android mixer, and widely supported on
   modern phones. Its format support is usually narrow, so Hexa may still resample the file
   itself — but what leaves for the hardware has already bypassed the mixer.
 - **USB Exclusive** — for external DACs, and the best bit-perfect output you can get from one.
   Hexa claims the DAC, drives it with its own driver, and feeds it bytes over isochronous USB
   transfers.
-- **AAudio Shared** — the modern low-latency API, sharing the output with the system. It still
-  passes through the mixer, but with less latency than the standard path.
+- **AAudio Shared** — the native AAudio API in shared mode. It still passes through the
+  mixer, but it is a shorter path to it than AudioTrack's, without claiming the output.
 - **AudioTrack** — the standard Android output, shared and mixed. The one every device has, and
   the fallback that is always there.
 
