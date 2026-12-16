@@ -58,25 +58,36 @@
   </tr>
 </table>
 
-## 🎧 High-resolution output, honestly
+## 🎧 Audio, without the guesswork
 
-Most Android players hand your music to the system mixer, and the mixer resamples it to
-whatever the phone happens to be doing at that moment. A 24-bit / 96 kHz file comes out at
-48 kHz, and nothing on screen tells you it happened.
+Hi-Res support is easy to advertise. What happens between the audio file and the output
+hardware is a different story.
 
-Hexa goes another way. On supported devices it plays through a **Direct Path** or **MMAP
-Exclusive** output that steps around the mixer entirely, so the file reaches the hardware at
-its own rate and bit depth. No hidden resampling, no silent conversion.
+Android offers several audio paths, each with its own capabilities, limitations and level of
+hardware access. Hexa gives you a choice over all that.
 
-Plug in a USB DAC and **USB Exclusive** takes over: Hexa claims the device, drives it at the
-rate and depth it declares, and controls its own hardware volume. (Requires a capable Audio HAL.)
+Five output routes, each approaching audio playback differently:
 
-That is the whole point of the app. Everything else exists so this part can work.
+- **Direct** — Hexa opens the device's direct output port itself, so the stream reaches the
+  hardware without passing through the mixer. Where a phone exposes one, the file keeps its own
+  rate and depth.
+- **MMAP Exclusive** — the same idea through the low-latency MMAP path: Hexa holds the output
+  exclusively, and if the stream stalls it steps down to Direct before it ever reaches the mixer.
+- **USB Exclusive** — Hexa claims the USB DAC itself, asks what it accepts, and drives it at
+  that rate and depth, with the DAC's own volume control and native DSD.
+- **AAudio Shared** — the modern low-latency API, sharing the output with the system. It still
+  passes through the mixer, but with less latency than the standard path.
+- **AudioTrack** — the standard Android output, shared and mixed. The one every device has, and
+  the fallback that is always there.
 
-And when a phone doesn't allow it, Hexa says so. The player reports the path, rate and depth
-that were **actually used** for the track playing — not the ones that were requested. If your
-phone caps direct output at 48 kHz, you will see 48 kHz and know it is the phone's limit, not
-a guess at the player's.
+### 🔍 Transparency is part of the experience
+
+An output mode selected in settings doesn't necessarily tell you what your hardware actually
+supports. A requested sample rate isn't proof that the output received it.
+
+Hexa makes the playback pipeline visible. It reports the output path actually in use, alongside
+the sample rate and bit depth delivered through that path. If your hardware imposes limitations
+or conversion becomes necessary, you aren't left guessing.
 
 ## ⚙️ A robust audio engine
 
