@@ -68,20 +68,14 @@ hardware access. Hexa gives you a choice over all that.
 
 Five output routes, each approaching audio playback differently:
 
-- **Direct** — Hexa opens the device's direct output port itself, so the stream reaches the
-  hardware without passing through the mixer. The port is asked what rates and depths it
-  accepts, and the file is matched to that list rather than to the system's. When a file cannot
-  be met exactly, the rate is chosen first and the depth second, and the player reports what was
-  used, not what was asked for.
-- **MMAP Exclusive** — the same idea on the low-latency path. Hexa holds the output
-  exclusively, which is what lets it keep a short buffer without the mixer interleaving its own
-  clock. If the stream stalls, it steps down to Direct before it ever falls to the mixer, and
-  the depth it stalled at is remembered so the next track does not repeat the failure.
-- **USB Exclusive** — Hexa claims the USB DAC itself: it reads what the device declares, asks
-  the clock which rates it accepts, and opens the alternate that matches. Rate and depth come
-  from the DAC rather than from Android, volume comes from the DAC's own control, and DSD goes
-  out on its own alternate instead of being packed into PCM. The grant survives a cold start,
-  and each DAC remembers its own level and volume mode.
+- **Direct** — the bit-perfect route through the phone's own headphone jack. It steps around
+  the mixer completely, but few devices expose one, so it is not widely available.
+- **MMAP Exclusive** — the practical way around the Android mixer, and widely supported on
+  modern phones. Its format support is usually narrow, so Hexa may still resample the file
+  itself — but what leaves for the hardware has already bypassed the mixer.
+- **USB Exclusive** — for external DACs, and the best bit-perfect output you can get from one.
+  Hexa claims the DAC, drives it with its own driver, and feeds it bytes over isochronous USB
+  transfers.
 - **AAudio Shared** — the modern low-latency API, sharing the output with the system. It still
   passes through the mixer, but with less latency than the standard path.
 - **AudioTrack** — the standard Android output, shared and mixed. The one every device has, and
