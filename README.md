@@ -68,8 +68,9 @@ hardware access. Hexa gives you a choice over all that.
 
 Five output routes, each approaching audio playback differently:
 
-- **Direct** — the bit-perfect route through the phone's own headphone jack. It steps around
-  the mixer completely, but few devices expose one, so it is not widely available.
+- **Direct** — the bit-perfect route into a port on the device itself. It steps around the
+  mixer completely. Where an OEM exposes one it may be the headphone jack, the internal DAC,
+  HDMI, or the speakers — but most phones expose none, so it is not widely available.
 - **MMAP Exclusive** — the practical way around the Android mixer, and widely supported on
   modern phones. Its format support is usually narrow, so Hexa may still resample the file
   itself — but what leaves for the hardware has already bypassed the mixer.
