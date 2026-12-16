@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>A bit-perfect music player for Android</b><br>
-  It hands your audio to the hardware instead of the mixer, and stays out of your way while it does it.
+  More than a music player. A carefully engineered Android audio experience, combining high-fidelity playback, extensive DSP, and a refined interface.
 </p>
 
 <p align="center">
