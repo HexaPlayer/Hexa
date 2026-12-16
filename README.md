@@ -11,6 +11,7 @@
   <a href="https://github.com/HexaPlayer/Hexa/releases/latest"><img src="https://img.shields.io/github/v/release/HexaPlayer/Hexa?style=for-the-badge&label=RELEASE&labelColor=0B0B0F&color=0091FF&logo=github&logoColor=0091FF" alt="Latest release"></a>
   <a href="https://github.com/HexaPlayer/Hexa/releases"><img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENCE-LGPL--2.1-0B0B0F?style=for-the-badge&labelColor=0B0B0F&logo=gnu&logoColor=white" alt="Licence: LGPL 2.1"></a>
   <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/TELEGRAM-0B0B0F?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
   <a href="https://www.reddit.com/r/HexaCommunity"><img src="https://img.shields.io/badge/REDDIT-0B0B0F?style=for-the-badge&logo=reddit&logoColor=FF4500" alt="r/HexaCommunity"></a>
 </p>
@@ -217,6 +218,15 @@ audio policy declares for each path.
 ## 🆕 What changed in 4.0
 
 See [the changelog](docs/CHANGELOG-4.0.md) for everything this release rebuilt.
+
+## 📄 Licence
+
+The Hexa app is not free software — the APK and its source are not licensed for
+redistribution. What is in this repository, and the third-party components the app links,
+are covered in [NOTICE](NOTICE): the documentation and the licence notices are under the
+**GNU Lesser General Public License 2.1** ([LICENSE](LICENSE)), libsoxr is LGPL 2.1 or later,
+and FFmpeg is built without `--enable-gpl`, so it too is LGPL 2.1 or later. Both are linked
+as shared libraries and shipped unmodified, which is what lets them be replaced.
 
 ## 💬 Feedback
 

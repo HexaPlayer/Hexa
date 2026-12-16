@@ -1,0 +1,47 @@
+Hexa — licence notice
+=====================
+
+This repository holds Hexa's documentation and the licence texts for the
+third-party components the app ships. What is under which licence:
+
+1. The Hexa application
+   ---------------------
+   The Hexa app itself — the APK you download from Releases, and its source —
+   is not free software and is not licensed for redistribution or modification.
+   Nothing in this repository grants a licence to the app's code.
+
+2. This repository
+   -----------------
+   The documentation in this repository (README, screenshots, changelog) and
+   the licence notices under libsoxr/ are released under the GNU Lesser
+   General Public License, version 2.1, reproduced in full in LICENSE.
+
+3. SoX Resampler Library (libsoxr)
+   ---------------------------------
+   Copyright (c) 2007-18 robs@users.sourceforge.net
+
+   Hexa links libsoxr to resample audio. It is used unmodified, as a shared
+   library, and is distributed under the GNU Lesser General Public License,
+   version 2.1 or later. The full text is in LICENSE and in
+   libsoxr/COPYING.LGPL; the library's own notice is in libsoxr/LICENCE.
+
+   Because libsoxr is linked as a shared library and not modified, Hexa
+   satisfies LGPL 2.1 section 6: the library can be replaced with a modified
+   version by rebuilding the app against a different libsoxr.
+
+4. FFmpeg
+   --------
+   Hexa builds FFmpeg with --disable-gpl and --disable-nonfree, so the result
+   is covered by the GNU Lesser General Public License, version 2.1 or later.
+   FFmpeg is linked as shared libraries (libavcodec, libavformat, libavutil,
+   libswresample), which are shipped unmodified inside the APK.
+
+   FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+
+5. Other components
+   ------------------
+   The remaining third-party libraries Hexa uses (AndroidX, Kotlin, Compose,
+   libFLAC and friends) are under Apache 2.0 or their own permissive licences
+   and are used as published.
+
+Questions about licensing: https://t.me/HexaPlayerSupport
