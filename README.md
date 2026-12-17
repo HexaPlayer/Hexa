@@ -142,6 +142,8 @@ to hunt for, nothing moving unless you moved it.
 - **The player, rebuilt.** A backdrop drawn from the cover's own colours, a seek bar that
   follows your finger, transport that stays out of the way, and an output chain sheet that
   shows every stage from file to DAC
+- **The mini player answers a thumb.** Tap it and it expands into the player; swipe it left or
+  right to skip to the next or previous track, without opening anything
 - **Lyrics, line by line.** Word-synced timing where the file carries it, line-synced where it
   does not, and a plain list when there is none. The line being sung stays lit while the rest
   fade with distance, and a word-timed line lights as it is sung rather than all at once;
