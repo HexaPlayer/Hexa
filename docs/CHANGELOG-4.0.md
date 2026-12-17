@@ -31,6 +31,8 @@ Gapless playback: the next track is opened while the current one still plays, so
 
 A backdrop drawn from the cover's own colours, a seek bar that follows the finger, and transport that gets out of the way. The queue is switchable, the track's own actions are one tap away, and a sleep timer sits where you expect it.
 
+The mini player answers a thumb: tap it and it expands into the player, or swipe it left and right to skip to the next or previous track without opening anything.
+
 ## Lyrics, line by line
 
 - Word-synced timing where the file carries it, line-synced where it does not, and a plain list when there is no timing at all
@@ -114,4 +116,5 @@ A new icon, four fonts, and an accent picker with presets, a colour wheel and a 
 ```
 SHA-256  09fbe8db27036e2aa0cde2b2bf25bf233ec5c0b8e84c733737e1030e759c3f33
 ```
+
 
