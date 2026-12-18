@@ -36,3 +36,10 @@ A smaller update than 4.0, and mostly about the things you touch every day: how 
 ## Logs, when something is wrong
 
 - **Diagnostics can write a log to Downloads.** One tap, a timestamped file, with the build, device and Android version at the top and everything Hexa logged in the session below it
+
+`Hexa_v4.1.0-Euthymia.apk` — 16427732 bytes
+
+```
+SHA-256  3528ec59e4f9ca564a14a91b200b4f0729eaae940a83ba000000b5aa95a40800
+```
+
