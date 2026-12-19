@@ -51,3 +51,10 @@ Cue sheets, DST-compressed DSD, and a DAC volume that reaches the end of its own
 
 - A track is opened once instead of three times, which was behind some of the stalls before playback began
 - The USB ring is a third of its old depth, so less sits between the decoder and the DAC
+
+`Hexa_v4.2.0.apk` — 16853875 bytes
+
+```
+SHA-256  72d2c8d20a3a054785b32e9f3b6e94b9f7fe0aeb5405eeef080f56d84eb38c50
+```
+
