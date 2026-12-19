@@ -121,7 +121,9 @@ The part you never see is the part that has to be right.
 - **Gapless.** The next track is opened while the current one still plays, so an album runs as
   an album instead of a queue of gaps
 - **Its own decoder.** FFmpeg is built into the APK, so FLAC, ALAC, APE, WavPack, AIFF, DSD,
-  Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips
+  Opus, AAC, MP3 and WMA all play, including the formats Android's scanner skips. DST-compressed
+  DSDIFF is decoded to raw DSD by a decoder built into the app, and seeking inside one walks the
+  frame headers rather than decoding everything before it
 - **Two decoder preferences, chosen separately.** Preferred decoder for everything that is not
   Dolby — FFmpeg reads more formats, MediaCodec uses the device's own hardware decoder — and a
   separate Preferred Dolby decoder, where the device's decoder keeps the Atmos object layer
@@ -170,11 +172,14 @@ to hunt for, nothing moving unless you moved it.
   settings turns it off
 - **Folders Android ignores.** Point Hexa at a folder and it indexes what the system scanner
   skipped; hide a folder without forgetting it
+- **Cue sheets.** A `.cue` beside its audio becomes real tracks, with the titles, performer,
+  genre and year the cue carries, and playback respects the boundaries it describes
 - **Velvet Blur**, a soft grained glass behind the dock and the mini player — off by default,
   because it costs performance
 - **Light and dark**, both designed rather than inverted
-- **No account, no tracking, no internet.** The app does not request internet permission at
-  all — it cannot send anything anywhere
+- **No account, no tracking.** Nothing about you or your library leaves the device. The one
+  thing that uses the network is the update check, which asks GitHub for the latest release and
+  sends nothing back; it can be ignored entirely and the app works the same
 
 ## 🎚️ Equaliser and DSP
 
