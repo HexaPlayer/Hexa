@@ -26,39 +26,39 @@
 
 <table>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home,<br>further down</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/now-playing.png" width="240"><br><sub><b>Now Playing</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b><br>made for you, daily</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home,</b><br>further down<br>most played,<br>new arrivals</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/now-playing.png" width="240"><br><sub><b>Now Playing</b><br>Direct, 44.1 kHz</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/now-playing-life.png" width="240"><br><sub><b>Now Playing,<br>the cover</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/now-playing-dsd.png" width="240"><br><sub><b>DSD128<br>over USB</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library,<br>albums</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/now-playing-life.png" width="240"><br><sub><b>Now Playing</b><br>the cover, whole</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/now-playing-dsd.png" width="240"><br><sub><b>Now Playing</b><br>DSD128 over USB</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b><br>albums, by release</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/search.png" width="240"><br><sub><b>Search</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain,<br>USB Exclusive</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain,<br>Direct</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/search.png" width="240"><br><sub><b>Search</b><br>matches highlighted</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain</b><br>USB Exclusive</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain</b><br>Direct path</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/output-chain-mmap.png" width="240"><br><sub><b>Resampled<br>and dithered</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/output-chain-downmix.png" width="240"><br><sub><b>5.1 folded<br>to stereo</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/audio-analysis.png" width="240"><br><sub><b>Audio analysis</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/output-chain-mmap.png" width="240"><br><sub><b>Output chain</b><br>resampled<br>and dithered</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/output-chain-downmix.png" width="240"><br><sub><b>Output chain</b><br>5.1 folded<br>to stereo</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/audio-analysis.png" width="240"><br><sub><b>Audio analysis</b><br>DR, LUFS,<br>spectrogram</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/lyrics.png" width="240"><br><sub><b>Lyrics</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/playback-output.png" width="240"><br><sub><b>Output mode</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/playback-output-quality.png" width="240"><br><sub><b>Quality</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/lyrics.png" width="240"><br><sub><b>Lyrics</b><br>the sung line, lit</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/playback-output.png" width="240"><br><sub><b>Output mode</b><br>five ways out</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/playback-output-quality.png" width="240"><br><sub><b>Quality</b><br>resampling<br>and dither</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Parametric EQ</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b><br>DSD, volume,<br>decoders</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b><br>10 to 31 bands</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Parametric EQ</b><br>filters and Q</sub></td>
   </tr>
   <tr>
-    <td align="center" width="240"><img src="docs/screenshots/dsp-stereo.png" width="240"><br><sub><b>Stereo</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp;<br>Customisation</b></sub></td>
-    <td align="center" width="240"><img src="docs/screenshots/diagnostics.png" width="240"><br><sub><b>Diagnostics</b></sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/dsp-stereo.png" width="240"><br><sub><b>Stereo</b><br>balance, width,<br>space</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp;</b><br>Customisation<br>accent, font</sub></td>
+    <td align="center" width="240"><img src="docs/screenshots/diagnostics.png" width="240"><br><sub><b>Diagnostics</b><br>what the device<br>allows</sub></td>
   </tr>
 </table>
 
