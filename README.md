@@ -51,7 +51,7 @@
     <td align="center"><img src="docs/screenshots/playback-output-quality.png" width="240"><br><sub><b>Quality</b> — resampling and dither</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b> — rate, depth, and the path</sub></td>
+    <td align="center"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b> — DSD, volume, decoders</sub></td>
     <td align="center"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b> — 10 to 31 bands</sub></td>
     <td align="center"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Parametric EQ</b> — filters and Q</sub></td>
   </tr>
