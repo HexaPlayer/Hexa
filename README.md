@@ -33,7 +33,7 @@
   <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/now-playing-life.png" width="240"><br><sub><b>Now Playing</b><br>the cover,<br>whole</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/now-playing-dsd.png" width="240"><br><sub><b>Now Playing</b><br>DSD128<br>over USB</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b><br>albums,<br>by release</sub></td>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b><br>tracks,<br>by title</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/search.png" width="240"><br><sub><b>Search</b><br>matches<br>high&shy;lighted</sub></td>
