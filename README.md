@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HexaPlayer/Hexa/releases/latest"><img src="docs/badge-release.svg" alt="Latest release: v4.1.0"></a>
-  <a href="https://github.com/HexaPlayer/Hexa/releases"><img src="https://img.shields.io/github/downloads/HexaPlayer/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
+  <a href="https://github.com/TheEuthymia/Hexa/releases/latest"><img src="docs/badge-release.svg" alt="Latest release: v4.1.0"></a>
+  <a href="https://github.com/TheEuthymia/Hexa/releases"><img src="https://img.shields.io/github/downloads/TheEuthymia/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
   <a href="#install"><img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENCE-LGPL--2.1-E5A50A?style=for-the-badge&labelColor=0B0B0F&logo=gnu&logoColor=E5A50A" alt="Licence: LGPL 2.1"></a>
   <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/TELEGRAM-0B0B0F?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
