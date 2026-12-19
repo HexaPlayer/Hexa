@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <sub><b>Hexa v4.x — Euthymia</b></sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/TheEuthymia/Hexa/releases/latest"><img src="docs/badge-release.svg" alt="Latest release: v4.2.0"></a>
   <a href="https://github.com/TheEuthymia/Hexa/releases"><img src="https://img.shields.io/github/downloads/TheEuthymia/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
   <a href="#install"><img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer"></a>
