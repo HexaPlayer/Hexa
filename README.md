@@ -27,7 +27,7 @@
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b> — made for you, daily</sub></td>
-    <td align="center"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home, dark</b> — the same, after dark</sub></td>
+    <td align="center"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home, further down</b> — most played, new arrivals</sub></td>
     <td align="center"><img src="docs/screenshots/now-playing.png" width="240"><br><sub><b>Now Playing</b> — Direct, 44.1 kHz</sub></td>
   </tr>
   <tr>
